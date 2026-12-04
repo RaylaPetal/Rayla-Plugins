@@ -125,5 +125,29 @@
     "TestingAssemblyVersion": "0.3.6.3",
     "TestingDalamudApiLevel": 15,
     "DownloadLinkTesting": "https://github.com/RaylaPetal/corruption/releases/download/v0.3.6.3-testing/Corruption-0.3.6.3.zip"
-  }
+  },
+  {
+  "Author": "Rayla Petal",
+  "Name": "PluginDock",
+  "InternalName": "PluginDock",
+  "AssemblyVersion": "1.0.0.0",
+  "Description": "A small hotbar docked to an edge of the game window that stays hidden until you move the mouse to that edge. Tick the installed plugins you want on it and each button runs that plugin's command (like /posekit) to open its window. Show icons, names or both; drag the bar anywhere along an edge, then lock it. Plugin icons are downloaded once from each plugin's listed icon address and cached.",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "Punchline": "A hidden edge hotbar that opens your other plugins' windows in one click.",
+  "IconUrl": "https://raw.githubusercontent.com/RaylaPetal/PluginDock/main/PluginDock/images/icon.png",
+  "RepoUrl": "https://github.com/RaylaPetal/PluginDock",
+  "Tags": [
+    "hotbar",
+    "launcher",
+    "shortcut",
+    "utility"
+  ],
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkInstall": "https://github.com/RaylaPetal/PluginDock/releases/download/v1.0.0.0/PluginDock-1.0.0.0.zip",
+  "DownloadLinkUpdate": "https://github.com/RaylaPetal/PluginDock/releases/download/v1.0.0.0/PluginDock-1.0.0.0.zip",
+  "Changelog": "PluginDock 1.0\n\n- A hotbar docked to a screen edge, hidden until the mouse reaches that edge.\n- Tick installed plugins to add them; each button runs the plugin's command (like /posekit).\n- Icons, names or both; drag the bar to any edge and lock it.\n- /plugindock opens the settings.",
+  "LastUpdate": "1796382181"
+}
 ]
