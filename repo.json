@@ -58,8 +58,8 @@
     "Author": "Rayla Petal",
     "Name": "Corruption",
     "InternalName": "Corruption",
-    "AssemblyVersion": "0.4.3.3",
-    "Description": "Earn XP and arousal when you and a nearby player with the plugin both play animations from mods you each picked in Penumbra. Level through corruption tiers, climax through Slappy & Grabby, bond with a regular partner, earn and wear titles, spend Sins in the shop, and opt into a full pregnancy system. Everything runs locally.\nRequires Penumbra, SimpleHeels, Slappy & Grabby and a sync service such as Lightless. Glamourer, Moodles and Intiface Central are optional. 18+ content.",
+    "AssemblyVersion": "0.4.3.4",
+    "Description": "Earn XP and arousal when you and a nearby player with the plugin both play animations from mods you each picked in Penumbra. Level through corruption tiers, climax through Slappy & Grabby or into Cummy layers, bond with a regular partner, earn and wear titles, spend Sins in the shop, and opt into a full pregnancy system. Everything runs locally.\nRequires Penumbra, SimpleHeels, a sync service such as Lightless, and either Slappy & Grabby or Cummy. Glamourer, Moodles and Intiface Central are optional. 18+ content.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Punchline": "Earn corruption with someone nearby while your animations play.",
@@ -73,10 +73,10 @@
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/RaylaPetal/corruption/releases/download/v0.4.3.3/Corruption-0.4.3.3.zip",
-    "DownloadLinkUpdate": "https://github.com/RaylaPetal/corruption/releases/download/v0.4.3.3/Corruption-0.4.3.3.zip",
-    "Changelog": "- Corruption now needs Slappy & Grabby, and no longer uses Cummy. Slappy shows your climaxes and creampies, and Corruption decides whether a partner's climax was inside you. Without Slappy, scenes still earn but no creampie is counted, so nobody can get pregnant. To install it, add https://raw.githubusercontent.com/CandyAppleUwU/SlappyGrabby/main/repo.json in /xlsettings > Experimental > Custom Plugin Repositories.\n- Gone with Cummy: layers on your body, Full Body, licking a partner clean, picking a spot outside for your climax, the Cum Magnet item, and creampies sent from Cummy's menu. Being painted still counts: when Slappy shows fluid appear on you in a scene with a partner, that's one for Painted and Cum Dump and for a craving, though a second load while you're still marked isn't seen until you clean up. Cleanup Crew, Drenched, Head to Toe and Glazed can't be earned any more, since Slappy doesn't say where the fluid is; if you have them you keep them. The Mouthful and Both Ways titles have new bonuses.\n- Growing belly: once a pregnancy is confirmed, your belly now grows a little every day until the birth, with nothing to set up. It looks best on a body with a belly bone, such as Eve, Rue or YAS; other bodies get a wider waist. Corruption draws it itself, so for now only you see it. Turn it off or change its size in Settings > Pregnancy.\n- New setting, off by default: \"Anal creampies can get me pregnant\" in Settings > Pregnancy.",
-    "LastUpdate": "1798648731",
+    "DownloadLinkInstall": "https://github.com/RaylaPetal/corruption/releases/download/v0.4.3.4/Corruption-0.4.3.4.zip",
+    "DownloadLinkUpdate": "https://github.com/RaylaPetal/corruption/releases/download/v0.4.3.4/Corruption-0.4.3.4.zip",
+    "Changelog": "- Cummy is back, as a choice: Settings > Integration picks Slappy & Grabby or Cummy, one or the other and never both. It starts on Slappy & Grabby; if you'd rather keep Cummy, choose it there. The one you don't choose isn't asked for anything, even when it's installed.\n- With Cummy chosen, everything Cummy did is back: layers where a partner's climax lands, Full Body, licking a partner clean, picking a spot outside, the Cum Magnet item, creampies sent from Cummy's menu, and the Cleanup Crew, Drenched, Head to Toe and Glazed achievements. Slappy links aren't started or read then, so a Slappy link is no scene.\n- With Slappy & Grabby chosen it works as in 0.4.3.3: Slappy shows your climaxes and creampies, Corruption decides whether a partner's climax was inside you, a Slappy link counts as a scene, and being painted counts when Slappy shows fluid appear on you. If Slappy isn't installed, Cummy no longer stands in for it: install Slappy or switch to Cummy.\n- Titles: Cleanup Crew, Glazed, Mouthful and Both Ways have their earlier bonuses again.\n- \"Anal creampies can get me pregnant\" (off by default) applies with either one.",
+    "LastUpdate": "1798658048",
     "TestingAssemblyVersion": "0.4.3.1",
     "TestingDalamudApiLevel": 15,
     "DownloadLinkTesting": "https://github.com/RaylaPetal/corruption/releases/download/v0.4.3.1-testing/Corruption-0.4.3.1.zip"
@@ -104,5 +104,29 @@
   "DownloadLinkUpdate": "https://github.com/RaylaPetal/PluginDock/releases/download/v1.0.0.0/PluginDock-1.0.0.0.zip",
   "Changelog": "PluginDock 1.0\n\n- A hotbar docked to a screen edge, hidden until the mouse reaches that edge.\n- Tick installed plugins to add them; each button runs the plugin's command (like /posekit).\n- Icons, names or both; drag the bar to any edge and lock it.\n- /plugindock opens the settings.",
   "LastUpdate": "1796382181"
+},
+{
+  "Author": "Rayla Petal",
+  "Name": "Cummy",
+  "InternalName": "Cummy",
+  "AssemblyVersion": "2.7.3.1",
+  "Description": "Pair with someone over tells, then right-click them to layer cum onto a body part. Layers stack on top of their own current skin (Bibo body), are published through Penumbra so sync plugins show them to everyone, and stay until cleaned or dried off.\nRequires Penumbra. 18+ content.",
+  "ApplicableVersion": "any",
+  "DalamudApiLevel": 15,
+  "Punchline": "Cum layering system for your paired partners.",
+  "RepoUrl": "https://github.com/RaylaPetal/cummy",
+  "IconUrl": "https://raw.githubusercontent.com/RaylaPetal/cummy/main/Cummy/images/icon.png",
+  "Tags": [
+    "nsfw",
+    "penumbra",
+    "overlay",
+    "bibo"
+  ],
+  "IsHide": false,
+  "IsTestingExclusive": false,
+  "DownloadLinkInstall": "https://github.com/RaylaPetal/cummy/releases/download/v2.7.3.1/Cummy-2.7.3.1.zip",
+  "DownloadLinkUpdate": "https://github.com/RaylaPetal/cummy/releases/download/v2.7.3.1/Cummy-2.7.3.1.zip",
+  "Changelog": "- Fixed your character being redrawn over and over (and Cummy stuck on \"Waiting for your character to finish loading\") after 2.7.3.0. New layers are shown with a normal redraw again.\n- Fixed layers disappearing with Proteus when a Glamourer design is applied: Cummy now puts its layers back if another plugin turns them off.\n- Drying and dripping still wait while you're emoting or sitting, and changes due close together still happen at once.",
+  "LastUpdate": "1796333552"
 }
 ]
